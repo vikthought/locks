@@ -1,0 +1,61 @@
+PATIO HANDLE GUARD V4 -- ADJUSTABLE END STOP PROTOTYPE
+All dimensions in millimeters. Replaces V3 for bench evaluation.
+
+PRINT
+M/M_A.stl and M/M_B.stl are the first choice. L pair is backup for a thicker
+handle. S pair for a smaller handle. Do not mix sizes. Print the same size pair
+in PETG, 0.20 layer, 5-6 walls, 40-50% infill, 5 top/bottom layers. Orientations
+are provided with a diagonal rotation for bed clearance; center each on the bed.
+Supports and brim may be required. Each primary STL has a ~175 x 149 mm XY
+bounding box and 77.5-86.5 mm height. Preview in your slicer. No strength rating.
+
+WHAT CHANGED
+Original V3 collar and padlock ears retained. Each half now has upper/lower
+8 mm thick side rails with 5.6 mm holes at 8 mm pitch. Total rail height 222 mm.
+Top hole centers z=92,100,108,116,124,132. Bottom=-44,-52,-60,-68,-76.
+Coordinate z=0 is estimated thumbturn pivot, x=22 is stop axis. Choose the
+closest positions above/below the actual handle's fixed curved ends; photo
+based geometry is not a scan. Not all settings will work on all handles.
+
+HARDWARE
+1 Puroma TH002 short-shackle combination padlock (nominal 6.35 mm shackle).
+1 M4 x 30 mm hinge bolt, washer, nut or equivalent pin.
+4 M5 x 30 mm bolts, 4 M5 washers, 4 M5 nuts (one independent stop on each
+half at the top and bottom). A standard washer about 1 mm thick and a nut
+about 4 mm thick are assumed. Check that the screw ends do not meet or
+interfere in the middle. Do NOT use a single long bolt joining the halves.
+Optional: protective heat-shrink or rubber caps on the stop screws. Sleeve STLs
+have nominal 5.5 mm bores, 17 mm length and 8, 10, 12, 14 or 16 mm diameters;
+only for cushioning/adjustment, not structural. Secure any sleeve to its own
+bolt (e.g. heat-shrink); do not leave loose pieces that could fall or jam.
+
+BENCH SETUP
+On a detached handle or unoccupied open mock fixture only, choose the nearest
+upper/lower stop positions that do not interfere with the handle. Fit one M5
+bolt through each chosen rail hole from the outside; retain it with a nut on
+the inside of that same rail. Use washers and avoid over-tightening plastic.
+Four independent inward-facing stops, two per end. They must not join the
+shells. Pick a sleeve diameter that reduces the gaps without compressing or
+scraping the handle. Upper stop should limit downward translation and lower
+stop should limit upward translation. Do not force or pry against the handle.
+With the lock open, confirm the halves can be separated without tools or
+binding; V3 hinge swing and V4 added-stop opening clearance are not verified.
+In a bench mock only, check movement and rotation under gentle hand loads;
+if the guard shifts enough to uncover the lever, reject that fit. Do not apply
+loads to installed glass or use a person as a test subject.
+
+LIMITATIONS
+Not a tested security device. The rails improve the geometry of a bench
+prototype but do not establish resistance to manipulation, force, damage,
+rotation, or latch access. Neither the handle, padlock nor the door is measured
+or scanned. No physical test. Do not use on an occupied door where a combination
+would be necessary to leave, or to confine anyone. Even a door not designated
+as an exit may be needed in an emergency. For protection against a danger
+outside, use suitable manufacturer-approved door security hardware with
+immediate inside release; do not rely on printed plastic as primary protection.
+
+FILES
+Six main STLs, optional sleeves, parametric OpenSCAD source, illustration of
+reference handle and lock, and CAD validation notes. Source: select size M/L/S,
+part A/B, print_pose=true to regenerate main halves; part=sleeve and sleeve_d
+for optional sleeve. STL units mm. No further measurements were available.

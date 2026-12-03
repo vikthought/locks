@@ -1,0 +1,15 @@
+CAD validation (not physical testing)
+- Source STL: watertight, single connected component.
+- A and B: each watertight, winding-consistent, one connected component.
+- Print extents A and B: 102.5 x 40.116 x 45.32 mm each; front wall at bed.
+- Closed assembly: only coincident seam contact, no solid overlap. Exact
+  CGAL intersection contains a surface (no enclosed volume).
+- Sampled hinge-open angles 5, 15, 30, 45, 60, 90, 120, 150, 180 degrees:
+  empty A/B intersection at each angle (not continuous-sweep certification).
+- Simplified padlock envelope (6.35 mm shackle, assumed 23 mm inner width,
+  27 mm inner height and 44 x 22 x 47 mm body): empty intersection with
+  closed printed halves, assuming the orientation in the preview.
+- New reinforcement is outside the original interior cavity at the seam.
+- Assumptions: original STL at 88% was a good fit, exact padlock internal
+  dimensions and physical insertion trajectory have not been measured.
+- No mechanical strength, actual egress, security or physical fit test.

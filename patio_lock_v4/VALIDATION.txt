@@ -1,0 +1,32 @@
+V4 CAD CHECKS ONLY -- NOT A PHYSICAL OR SECURITY VALIDATION
+
+L/L_A.stl: PASS | bounding box 175.20 x 148.83 x 86.50 mm | solid volume 81.20 cm3
+L/L_B.stl: PASS | bounding box 175.20 x 148.83 x 86.50 mm | solid volume 87.34 cm3
+M/M_A.stl: PASS | bounding box 175.20 x 148.83 x 80.50 mm | solid volume 76.36 cm3
+M/M_B.stl: PASS | bounding box 175.20 x 148.83 x 80.50 mm | solid volume 81.80 cm3
+S/S_A.stl: PASS | bounding box 175.20 x 148.83 x 77.50 mm | solid volume 76.83 cm3
+S/S_B.stl: PASS | bounding box 175.20 x 148.83 x 77.50 mm | solid volume 82.27 cm3
+sleeves/sleeve_10mm.stl: PASS | bounding box 10.00 x 10.00 x 17.00 mm | solid volume 0.93 cm3
+sleeves/sleeve_12mm.stl: PASS | bounding box 12.00 x 12.00 x 17.00 mm | solid volume 1.51 cm3
+sleeves/sleeve_14mm.stl: PASS | bounding box 14.00 x 14.00 x 17.00 mm | solid volume 2.21 cm3
+sleeves/sleeve_16mm.stl: PASS | bounding box 16.00 x 16.00 x 17.00 mm | solid volume 3.01 cm3
+sleeves/sleeve_8mm.stl: PASS | bounding box 8.00 x 8.00 x 17.00 mm | solid volume 0.45 cm3
+
+Closed shell solid intersections (OpenSCAD CGAL): S, M, L empty.
+M nominal reference padlock vs shells: empty.
+M nominal reference stops (124/-68, 12 mm sleeves) vs reference handle: empty.
+Full handle vs V4 shell Boolean did not complete within time limit. Added rails
+are entirely at |y| >= 22 mm; the V3 illustrative handle is at |y| <= 12 mm.
+Thus the rails alone do not intersect that reference; no new full-assembly
+Boolean pass is claimed. The original V3 housing is unchanged.
+
+Approximate 2D stop calculation: assuming the V3 curved handle centerline
+x=-5+58cos(a), z=31+80sin(a), a=-90..90 degrees, a grip radius 11.5 mm
+and stop radius 6 mm at x=22, the stop-center contact limits are approximately
+z=-60.16 and +122.16. With example z=-68/+124 there is ~7.84 mm upward
+and ~1.84 mm downward travel before nominal stop contact, ignoring all other
+geometry, deflection, rotation and tolerance. NOT a prediction for the door.
+Select positions/sleeves to minimize gaps on a detached handle or open mock.
+
+No physical fit, latch access/retention, hinge opening, installation, mechanical
+strength, heat, security, tamper resistance, or egress verification performed.
